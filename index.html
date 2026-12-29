@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Baby Gurlll ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #fffafa;
+  color: #ad7b87;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 55px 20px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(circle at 10% 10%, #fff0f3, transparent 35%),
+    radial-gradient(circle at 90% 85%, #fff0ed, transparent 35%),
+    #fffafa;
+}
+
+.top-note {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #c58c9a;
+  margin-bottom: 45px;
+  font-weight: 500;
+}
+
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(38px, 10vw, 65px);
+  font-weight: 700;
+  color: #e58fa5;
+  line-height: 1.25;
+  margin: 0;
+  text-shadow: 0 4px 15px #f7dce3;
+}
+
+.line {
+  width: 65px;
+  height: 1px;
+  background: #e9b3bf;
+  margin: 35px auto;
+}
+
+.message {
+  max-width: 340px;
+  font-size: 14px;
+  line-height: 2.1;
+  color: #a77c85;
+  font-weight: 300;
+}
+
+.open-btn {
+  margin-top: 35px;
+  border: 1.5px solid #e9b3bf;
+  border-radius: 40px;
+  background: #fff5f6;
+  padding: 14px 55px;
+  color: #c77e91;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #f6e3e7;
+  transition: .3s;
+}
+
+.open-btn:active {
+  transform: scale(.94);
+  background: #fce8ed;
+}
+
+.decor {
+  position: fixed;
+  z-index: 5;
+  font-size: 25px;
+  cursor: pointer;
+  user-select: none;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-13px) rotate(8deg); }
+}
+
+#flower1 { top: 23%; left: 8%; }
+#flower2 { top: 35%; right: 9%; }
+#heart1 { bottom: 18%; left: 9%; }
+#heart2 { bottom: 12%; right: 10%; }
+#flower3 { top: 65%; left: 45%; }
+
+.letter {
+  display: none;
+  width: 100%;
+  max-width: 370px;
+  margin-top: 35px;
+  padding: 27px 22px;
+  border: 1px solid #f0d0d9;
+  background: rgba(255,247,248,.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px #f5e3e8;
+  text-align: left;
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  line-height: 2;
+  color: #a47782;
+  animation: appear .8s ease;
+}
+
+.letter p {
+  margin: 0 0 18px;
+}
+
+.letter .salutation {
+  font-size: 18px;
+  color: #d78399;
+  font-style: italic;
+}
+
+.letter .ending {
+  text-align: center;
+  color: #d78399;
+  font-style: italic;
+  margin-top: 22px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pasta {
+  max-width: 350px;
+  margin: 45px auto 10px;
+  font-size: 25px;
+  line-height: 2;
+  letter-spacing: 5px;
+  user-select: none;
+}
+
+.pasta span {
+  display: inline-block;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.pasta span:active {
+  transform: scale(1.5) rotate(15deg);
+}
+
+.petal {
+  position: fixed;
+  pointer-events: none;
+  z-index: 10;
+  animation: pop 1.5s ease-out forwards;
+}
+
+@keyframes pop {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-100px) scale(.5) rotate(35deg); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor" id="flower1" onclick="bloom(event)">🌷</div>
+<div class="decor" id="flower2" onclick="bloom(event)">🌸</div>
+<div class="decor" id="heart1" onclick="sparkle(event)">♡</div>
+<div class="decor" id="heart2" onclick="sparkle(event)">💗</div>
+<div class="decor" id="flower3" onclick="bloom(event)">🌼</div>
+
+<main class="page">
+
+  <div class="top-note">THIS IS ONLY FOR 😡</div>
+
+  <h1>MY BABY GURLLL ♡</h1>
+
+  <div class="line"></div>
+
+  <p class="message">
+    Some people enter our lives unexpectedly,
+    and somehow make the ordinary days
+    feel a little more beautiful.
+  </p>
+
+  <button class="open-btn" onclick="openLetter()">
+    Open
+  </button>
+
+  <div class="letter" id="letter">
+
+    <p class="salutation">My love, Rubal,</p>
+
+    <p>
+      I still can't put into words how grateful I am that I met you that day. Everything just feels so much better, brighter, and happier with you around. Being with you is easily my favorite part of every day. You make me smile so much, I feel completely at home with you, and I honestly just love you more and more with every single day. Thanks for always being you. I'm so lucky I get to call you my baby.
+    </p>
+
+    <p>
+      I'm so excited to start this new year with you, and I hope this year brings you even more joy, peace, and love. I believe in you so deeply, and I know this is going to be your year—the year you reach the goals you've been dreaming of, step into every opportunity you deserve, and see all your hard work pay off. I can't wait to watch you shine, celebrate every single win with you, and stand right by your side through it all. Happy New Year, my love.
+    </p>
+
+    <p class="ending">♡ ♡ ♡</p>
+
+  </div>
+
+  <div class="pasta">
+    <span>🍝</span><span>😋</span><span>🍝</span><span>🍝</span><span>😋</span>
+    <span>🍝</span><span>🍝</span><span>😋</span><span>🍝</span><span>🍝</span>
+    <span>😋</span><span>🍝</span><span>🍝</span><span>🍝</span><span>😋</span>
+    <span>🍝</span><span>😋</span><span>🍝</span><span>🍝</span><span>🍝</span>
+    <span>😋</span><span>🍝</span><span>🍝</span><span>😋</span><span>🍝</span>
+    <span>🍝</span><span>😋</span><span>🍝</span><span>🍝</span><span>😋</span>
+  </div>
+
+</main>
+
+<script>
+function makePetals(x, y, symbols) {
+  for (let i = 0; i < 9; i++) {
+    const item = document.createElement('span');
+    item.className = 'petal';
+    item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    item.style.left = (x + (Math.random() * 70 - 35)) + 'px';
+    item.style.top = (y + (Math.random() * 30 - 15)) + 'px';
+    item.style.fontSize = (14 + Math.random() * 15) + 'px';
+    document.body.appendChild(item);
+    setTimeout(() => item.remove(), 1600);
+  }
+}
+
+function sparkle(event) {
+  makePetals(event.clientX, event.clientY, ['♡', '♥', '💗', '💕']);
+}
+
+function bloom(event) {
+  makePetals(event.clientX, event.clientY, ['🌸', '🌷', '🌼', '✿', '✨']);
+}
+
+function openLetter() {
+  const letter = document.getElementById('letter');
+  const button = document.querySelector('.open-btn');
+
+  if (letter.style.display === 'block') {
+    letter.style.display = 'none';
+    button.textContent = 'Open';
+  } else {
+    letter.style.display = 'block';
+    button.textContent = 'Close';
+    letter.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+</script>
+
+</body>
+</html>
